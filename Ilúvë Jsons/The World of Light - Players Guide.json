@@ -9,7 +9,7 @@
 				"authors": [
 					"Arcane"
 				],
-				"version": "V17.1",
+				"version": "V17.2",
 				"url": "https://github.com/TheArcaneWarloc/World-Of-Light/blob/main/The%20World%20of%20Light%20-%20Players%20Guide.json",
 				"targetSchema": "1.2.0"
 			}
@@ -5302,6 +5302,68 @@
 				"CF/W"
 			],
 			"hasFluffImages": true
+		},
+		{
+			"name": "Fungal Catalyst",
+			"source": "WOL",
+			"type": "M|XPHB",
+			"rarity": "rare",
+			"reqAttune": "by a druid",
+			"reqAttuneTags": [
+				{
+					"class": "druid"
+				}
+			],
+			"weight": 4,
+			"weaponCategory": "simple",
+			"property": [
+				"V|XPHB"
+			],
+			"mastery": [
+				"Topple|XPHB"
+			],
+			"dmg1": "1d6",
+			"dmgType": "B",
+			"dmg2": "1d8",
+			"bonusWeapon": "+1",
+			"bonusSpellAttack": "+1",
+			"bonusSpellSaveDc": "+1",
+			"staff": true,
+			"entries": [
+				"This ancient wooden staff was once wielded by Mhenadur, the last Myconid of Madarch. Pale fungal growths coil around its length, occasionally releasing faint clouds of luminescent spores.",
+				"This staff can be wielded as a magic Quarterstaff that grants a +1 bonus to attack rolls and damage rolls made with it. While holding it, you gain a +1 bonus to spell attack rolls and your spell save DC.",
+				{
+					"type": "entries",
+					"name": "Blessing of Mhenadur",
+					"entries": [
+						"While holding the staff, you can cast the {@spell Enthrall|XPHB} spell from it once per day. The spell uses your spellcasting ability and requires no material components. Additionally, you are immune to the effects of all {@spell Entangle|XPHB} spells."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Unfettered Spores",
+					"entries": [
+						"You have Advantage on saving throws made to avoid or end the {@condition Restrained|XPHB} condition."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Entangling Strike",
+					"entries": [
+						"When you score a {@variantrule Critical Hit|XPHB} against an enemy using the staff, the staff casts the {@spell Entangle|XPHB} spell, centered on the space of the creature you hit. This spell uses your spellcasting ability and requires no components."
+					]
+				}
+			],
+			"attachedSpells": {
+				"daily": {
+					"1": [
+						"Enthrall|XPHB"
+					]
+				},
+				"other": [
+					"Entangle|XPHB"
+				]
+			}
 		}
 	],
 	"itemGroup": [
