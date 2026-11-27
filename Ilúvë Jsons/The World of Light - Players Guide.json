@@ -9,7 +9,7 @@
 				"authors": [
 					"Arcane"
 				],
-				"version": "V17.2",
+				"version": "V17.3",
 				"url": "https://github.com/TheArcaneWarloc/World-Of-Light/blob/main/The%20World%20of%20Light%20-%20Players%20Guide.json",
 				"targetSchema": "1.2.0"
 			}
@@ -9675,6 +9675,35 @@
 	],
 	"subclass": [
 		{
+			"name": "College of Spirits (Revised)",
+			"shortName": "Spirits (Revised)",
+			"source": "WOL",
+			"className": "Bard",
+			"classSource": "XPHB",
+			"edition": "one",
+			"additionalSpells": [
+				{
+					"prepared": {
+						"6": {
+							"daily": {
+								"1e": [
+									"spirit guardians|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"subclassFeatures": [
+				"College of Spirits|Bard|XPHB|Spirits (Revised)|WOL|3|WOL",
+				"Empowered Channeling|Bard|XPHB|SpirSpirits (Revised)its|WOL|6|WOL",
+				"Mystical Connection|Bard|XPHB|Spirits (Revised)|WOL|14|WOL"
+			],
+			"hasFluffImages": true
+		},
+
+
+		{
 			"className": "Cleric",
 			"classSource": "XPHB",
 			"name": "Madness Domain",
@@ -9926,8 +9955,8 @@
 			]
 		},
 		{
-			"name": "Spellfire Sorcery (Revised)",
-			"shortName": "Spellfire (Revised)",
+			"name": "Spellfire Sorcery (Variant)",
+			"shortName": "Spellfire (Variant)",
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
@@ -9960,10 +9989,10 @@
 				}
 			],
 			"subclassFeatures": [
-				"Spellfire Sorcery|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL",
-				"Absorb Spells|Sorcerer|XPHB|Spellfire (Revised)|WOL|6|WOL",
-				"Honed Spellfire|Sorcerer|XPHB|Spellfire (Revised)|WOL|14|WOL",
-				"Crown of Spellfire|Sorcerer|XPHB|Spellfire (Revised)|WOL|18|WOL"
+				"Spellfire Sorcery|Sorcerer|XPHB|Spellfire (Variant)|WOL|3|WOL",
+				"Absorb Spells|Sorcerer|XPHB|Spellfire (Variant)|WOL|6|WOL",
+				"Honed Spellfire|Sorcerer|XPHB|Spellfire (Variant)|WOL|14|WOL",
+				"Crown of Spellfire|Sorcerer|XPHB|Spellfire (Variant)|WOL|18|WOL"
 			],
 			"hasFluffImages": true
 		},
@@ -10010,6 +10039,179 @@
 		}
 	],
 	"subclassFeature": [
+		{
+			"name": "College of Spirits",
+			"source": "WOL",
+			"className": "Bard",
+			"classSource": "XPHB",
+			"subclassShortName": "Spirits (Revised)",
+			"subclassSource": "WOL",
+			"level": 3,
+			"entries": [
+				"{@i Call Forth Spirits from Beyond the Grave}",
+				"Bards of the College of Spirits conjure legendary spirits to change the world. But such entities are capricious, and what a Bard summons isn't always entirely under their control.",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Channeler|Bard|XPHB|Spirits (Revised)|WOL|3|WOL"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Spirits from Beyond|Bard|XPHB|Spirits (Revised)|WOL|3|WOL"
+				}
+			]
+		},
+		{
+			"name": "Channeler",
+			"source": "WOL",
+			"className": "Bard",
+			"classSource": "XPHB",
+			"subclassShortName": "Spirits (Revised)",
+			"subclassSource": "WOL",
+			"level": 3,
+			"entries": [
+				"You learn how to contact spirits beyond the grave, letting their power and knowledge flow through you. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Guiding Whispers",
+					"entries": [
+						"You know the {@spell Guidance|XPHB} cantrip. It has a range of 60 feet when you cast it."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spiritual Focus",
+					"entries": [
+						"You employ tools that aid you in channeling spirits. You gain a Gaming Set ({@item playing cards|XPHB}). You have proficiency with this Gaming Set, and you can use it or one of the following items as a {@variantrule Spellcasting Focus|XPHB} for your Bard spells: {@item Arcane Focus|XPHB} ({@item crystal|XPHB} or {@item orb|XPHB}), {@item Candle|XPHB}, or {@item Ink Pen|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Spirits from Beyond",
+			"source": "WOL",
+			"page": 17,
+			"className": "Bard",
+			"classSource": "XPHB",
+			"subclassShortName": "Spirits (Revised)",
+			"subclassSource": "WOL",
+			"level": 3,
+			"entries": [
+				"You can call forth spirits of the dead to empower you and your allies. When you take a {@variantrule Bonus Action|XPHB} to give a creature a Bardic Inspiration die, you can call forth the powers of a random spirit. To determine the spirit you channel, roll the Bardic Inspiration die and refer to the Spirits from Beyond table. Choose one creature you can see within 30 feet of yourself as the spirit's target. The spirit then takes effect; if a spirit's effect requires a saving throw, the DC equals your Bard spell save DC.",
+				{
+					"type": "entries",
+					"name": "Controlled Channeling",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can expend a use of your Bardic Inspiration and channel a specific spirit. When you do so, choose the spirit from the Spirits from Beyond table rather than rolling. The chosen spirit's corresponding number must be less than or equal to the highest number on your Bardic Inspiration die; for example, if your Bardic Inspiration die is a {@dice d8}, you can choose to channel any spirit up to (and including) the Shade.",
+						{
+							"type": "table",
+							"caption": "Spirits from Beyond",
+							"colLabels": [
+								"Bardic Insp. Die",
+								"Spirit and Unleash Effect"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"Beloved. The target regains {@variantrule Hit Points|XPHB} equal to a roll of your Bardic Inspiration die plus your Charisma modifier."
+								],
+								[
+									"2",
+									"Sharpshooter. The target takes Force damage equal to a roll of your Bardic Inspiration die plus your Charisma modifier."
+								],
+								[
+									"3",
+									"Avenger. Until the end of your next turn, any creature that hits the target with a melee attack roll takes Force damage equal to a roll of your Bardic Inspiration die."
+								],
+								[
+									"4",
+									"Renegade. The target can immediately take a {@variantrule Reaction|XPHB} to teleport up to 30 feet to an unoccupied space it can see."
+								],
+								[
+									"5",
+									"Fortune Teller. The target has {@variantrule Advantage|XPHB} on {@variantrule D20 Test|XPHB|D20 Tests} until the start of your next turn."
+								],
+								[
+									"6",
+									"Wayfarer. The target gains {@variantrule Temporary Hit Points|XPHB} equal to a roll of your Bardic Inspiration die plus your Bard level. While the target has these Temporary Hit Points, its {@variantrule Speed|XPHB} increases by 10 feet."
+								],
+								[
+									"7",
+									"Trickster. The target makes a Wisdom saving throw. On a failed save, the target takes Psychic damage equal to two rolls of your Bardic Inspiration die and has the {@condition Charmed|XPHB} condition until the start of your next turn. On a successful save, the target takes half as much damage only."
+								],
+								[
+									"8",
+									"Shade. The target has the {@condition Invisible|XPHB} condition until the end of its next turn or until the target makes an attack roll, deals damage, or casts a spell. When the invisibility ends, each creature in a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the target must succeed on a Constitution saving throw or take Necrotic damage equal to two rolls of your Bardic Inspiration die."
+								],
+								[
+									"9",
+									"Arsonist. The target makes a Dexterity saving throw, taking Fire damage equal to four rolls of your Bardic Inspiration die on a failed save or half as much damage on a successful one."
+								],
+								[
+									"10",
+									"Coward. The target and each creature of your choice in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the target must succeed on a Wisdom saving throw or have the {@condition Frightened|XPHB} condition until the start of your next turn. While a creature is Frightened, its {@variantrule Speed|XPHB} is halved (round down), and it can take either an action or a {@variantrule Bonus Action|XPHB}, not both."
+								],
+								[
+									"11",
+									"Brute. Each creature of your choice in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the target makes a Strength saving throw. On a failed save, a creature takes Thunder damage equal to three rolls of your Bardic Inspiration die and has the {@condition Prone|XPHB} condition. On a successful save, a creature takes half as much damage only."
+								],
+								[
+									"12",
+									"Priest. The target regains {@variantrule Hit Points|XPHB} equal to two rolls of your Bardic Inspiration die, and one of the following conditions of your choice ends on the target: {@condition Blinded|XPHB}, {@condition Charmed|XPHB}, {@condition Deafened|XPHB}, {@condition Paralyzed|XPHB}, {@condition Poisoned|XPHB}, or {@condition Stunned|XPHB}."
+								]
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Empowered Channeling",
+			"source": "WOL",
+			"className": "Bard",
+			"classSource": "XPHB",
+			"subclassShortName": "Spirits (Revised)",
+			"subclassSource": "WOL",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"Your ability to channel spirits improves. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Power from Beyond",
+					"entries": [
+						"Once per turn, when you cast a Bard spell with a spell slot that deals damage or restores {@variantrule Hit Points|XPHB}, roll {@dice 1d6}. You gain a bonus equal to the number rolled to one of the spell's damage rolls or to the total {@variantrule Hit Points|XPHB} the spell restores."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spiritual Manifestation",
+					"entries": [
+						"You always have the {@spell Spirit Guardians|XPHB} spell prepared. You can cast the spell once without a spell slot, and you regain the ability to cast it in this way when you finish a Long Rest.",
+						"Whenever you cast the spell, you can modify it so the spirits also guard against worldly threats. When you cast the spell in this way, you and allies within the spell's {@variantrule Emanation [Area of Effect]|XPHB|Emanation} have {@table Cover|XPHB|Half Cover}. Once you modify the spell in this way, you can't do so again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mystical Connection",
+			"source": "WOL",
+			"page": 18,
+			"className": "Bard",
+			"classSource": "XPHB",
+			"subclassShortName": "Spirits (Revised)",
+			"subclassSource": "WOL",
+			"level": 14,
+			"header": 2,
+			"entries": [
+				"You gain mastery over the spirits you call forth. Whenever you roll on the {@subclassFeature Spirits from Beyond|Bard|XPHB|Spirits|WOL|3|WOL|Spirits from Beyond table}, you can roll the die twice and choose which of the two effects to bestow. If you roll the same number on both dice, you can instead choose any effect on the table."
+			]
+		},
+
+
 		{
 			"name": "Madness Domain",
 			"source": "WOL",
@@ -11805,7 +12007,7 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 3,
 			"entries": [
@@ -11817,7 +12019,7 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 3,
 			"entries": [
@@ -11829,18 +12031,18 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 3,
 			"entries": [
 				"When you spend at least 1 Sorcery Point as part of the {@action Magic|XPHB} action or a {@variantrule Bonus Action|XPHB} on your turn, you can unleash one of the following magical effects of your choice. You can do so only once per turn.",
 				{
 					"type": "refSubclassFeature",
-					"subclassFeature": "Bolstering Flames|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL"
+					"subclassFeature": "Bolstering Flames|Sorcerer|XPHB|Spellfire (Variant)|WOL|3|WOL"
 				},
 				{
 					"type": "refSubclassFeature",
-					"subclassFeature": "Radiant Fire|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL"
+					"subclassFeature": "Radiant Fire|Sorcerer|XPHB|Spellfire (Variant)|WOL|3|WOL"
 				}
 			]
 		},
@@ -11849,7 +12051,7 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 3,
 			"entries": [
@@ -11858,11 +12060,11 @@
 				"Wielders of spellfire tend to have a penchant for wandering. Many travel between cosmopolitan settlements, such as those along the Sword Coast, and wield their magic in service of the common good. Others realize their own strange powers by roaming equally strange lands, from the magic-blasted wastes of the desert of Anauroch to the god-touched wilds of the Old Empires. Wherever they go in the Realms, spellfire Sorcerers are courted by factions with interests in the arcane arts, such as the Harpers, Cult of the Dragon, and Red Wizards.",
 				{
 					"type": "refSubclassFeature",
-					"subclassFeature": "Spellfire Burst|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL"
+					"subclassFeature": "Spellfire Burst|Sorcerer|XPHB|Spellfire (Variant)|WOL|3|WOL"
 				},
 				{
 					"type": "refSubclassFeature",
-					"subclassFeature": "Spellfire Spells|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL"
+					"subclassFeature": "Spellfire Spells|Sorcerer|XPHB|Spellfire (Variant)|WOL|3|WOL"
 				}
 			]
 		},
@@ -11871,7 +12073,7 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 3,
 			"entries": [
@@ -11912,13 +12114,13 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 6,
 			"header": 2,
 			"entries": [
-				"You always have {@spell Counterspell} prepared.",
-				"Additionally, whenever you successfully counter a spell of a level higher than the {@spell Counterspell} you cast, you regain {@dice 1d4} Sorcery Points."
+				"You always have {@spell Counterspell|PHB} prepared.",
+				"Additionally, whenever you successfully counter a spell of a level higher than the {@spell Counterspell|PHB} you cast, you regain {@dice 1d4} Sorcery Points."
 			]
 		},
 		{
@@ -11926,12 +12128,12 @@
 			"source": "WOL",
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 14,
 			"header": 2,
 			"entries": [
-				"Your {@subclassFeature Spellfire Burst|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL} improves. You add your {@class Sorcerer|XPHB} level to the {@variantrule Temporary Hit Points|XPHB} gained from {@subclassFeature Bolstering Flames|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL}, and the damage of {@subclassFeature Radiant Fire|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL} increases to {@dice 1d8}."
+				"Your {@subclassFeature Spellfire Burst|Sorcerer|XPHB|Spellfire (Variant)|WOL|3|WOL} improves. You add your {@class Sorcerer|XPHB} level to the {@variantrule Temporary Hit Points|XPHB} gained from {@subclassFeature Bolstering Flames|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL}, and the damage of {@subclassFeature Radiant Fire|Sorcerer|XPHB|Spellfire (Revised)|WOL|3|WOL} increases to {@dice 1d8}."
 			]
 		},
 		{
@@ -11940,7 +12142,7 @@
 			"page": 25,
 			"className": "Sorcerer",
 			"classSource": "XPHB",
-			"subclassShortName": "Spellfire (Revised)",
+			"subclassShortName": "Spellfire (Variant)",
 			"subclassSource": "WOL",
 			"level": 18,
 			"header": 2,
