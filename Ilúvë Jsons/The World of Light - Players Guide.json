@@ -9,7 +9,7 @@
 				"authors": [
 					"Arcane"
 				],
-				"version": "V17.3",
+				"version": "V17.3.1",
 				"url": "https://github.com/TheArcaneWarloc/World-Of-Light/blob/main/The%20World%20of%20Light%20-%20Players%20Guide.json",
 				"targetSchema": "1.2.0"
 			}
@@ -9696,7 +9696,7 @@
 			],
 			"subclassFeatures": [
 				"College of Spirits|Bard|XPHB|Spirits (Revised)|WOL|3|WOL",
-				"Empowered Channeling|Bard|XPHB|SpirSpirits (Revised)its|WOL|6|WOL",
+				"Empowered Channeling|Bard|XPHB|Spirits (Revised)|WOL|6|WOL",
 				"Mystical Connection|Bard|XPHB|Spirits (Revised)|WOL|14|WOL"
 			],
 			"hasFluffImages": true
